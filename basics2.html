@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Student Data & Registration Form</title>
+</head>
+<body>
+    <table border="1" cellpadding="8" cellspacing="0">
+        <caption><strong>Students Data</strong></caption>
+        <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>DOB</th>
+        </tr>
+        
+        <tr>
+        <td>Alex</td>
+        <td>alex@gmail.com</td>
+        <td>02/02/2001</td>
+        </tr>
+
+        <tr>
+        <td>Stephen</td>
+        <td>stephen@gmail.com</td>
+        <td>04/04/2001</td>
+        </tr>
+    </table>
+    <hr>
+
+   <form action="Submit.php" method="post">
+    <label>User Name:</label>
+    <input type="text" name="username" required><br><br>
+
+    <label>Email:</label>
+    <input type="email" name="email" required><br><br>
+
+    <label>Password:</label>
+    <input type="password" name="password" required><br><br>
+
+    <label>Date of Birth:</label>
+    <input type="date" name="dob"><br><br>
+
+    <label>Favorite Color:</label>
+    <input type="color" name="color"><br><br>
+
+    <label>Upload Resume:</label>
+    <input type="file" name="resume" accept=".pdf, .doc"><br><br>
+
+    <label>Volume Range:</label>
+    <input type="range" name="range"><br><br>
+
+    <label>Gender:</label><br>
+    <input type="radio" name="gender" value="male"> Male<br>
+    <input type="radio" name="gender" value="female"> Female<br>
+    <input type="radio" name="gender" value="others"> Others<br><br>
+
+    <label>Upload Photo:</label>
+    <input type="file" name="photo" accept=".jpg, .png, .jpeg"><br><br>
+
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
